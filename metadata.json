@@ -1,0 +1,6 @@
+{
+  "name": "Sistem Penilaian PAUD Kurikulum Merdeka",
+  "description": "Sistem digital penilaian perkembangan anak usia dini (TK/PAUD) real-time berbasis Kurikulum Merdeka 2026 terbaru dengan asisten penyusunan narasi rapor bertenaga Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
